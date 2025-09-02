@@ -1,0 +1,32 @@
+import React from 'react'
+import styles from './Skills.module.css'
+import { FaSquareJs   , FaReact, FaSass, FaGitAlt, FaNode } from 'react-icons/fa6'
+
+function Skills() {
+  return (
+    <div className= {styles.skill_con}>
+        <h3 className= {styles.skill_tiile}>My Skill Set</h3>
+        <div className= {styles.skill_list}>
+            <ul className= {styles.skill_list}>
+                <li>
+                    <FaSquareJs  />
+                </li>
+                <li>
+                    <FaReact />
+                </li>
+                <li>
+                    <FaSass />
+                </li>
+                <li>
+                    <FaGitAlt />
+                </li>
+                <li>
+                    <FaNode />
+                </li>
+            </ul>
+        </div>
+    </div>
+  )
+}
+
+export default Skills
